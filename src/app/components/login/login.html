@@ -1,0 +1,28 @@
+<div class="formContainer">
+  <Form class="loginForm" [formGroup]="loginForm" (submit)="logIn()" role="form">
+    <h2>Login to your account</h2>
+    <label for="username">
+      Username <br />
+      <input
+        type="text"
+        id="username"
+        name="username"
+        formControlName="username"
+        placeholder="Write your username"
+      />
+    </label>
+    <label for="password">
+      Password <br />
+      <input
+        type="password"
+        name="password"
+        formControlName="password"
+        id="password"
+        placeholder="Write your password"
+      />
+    </label>
+    <button type="submit" role="button">Enter</button>
+    <h3>Don't have an account yet?</h3>
+    <a routerLink="/registerUser">Sign up</a>
+  </Form>
+</div>

@@ -1,0 +1,39 @@
+.navbar {
+  background-color: #444;
+  padding: 15px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva,
+    Verdana, sans-serif;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  gap: 2em;
+  display: flex;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: 300ms all ease;
+}
+
+.navbar h1 {
+  font-weight: 300;
+  background: -webkit-linear-gradient(#eee, #b94545);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar a:hover {
+  font-weight: bold;
+  background: linear-gradient(to right, #eee, #ff6f61);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

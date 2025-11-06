@@ -1,0 +1,41 @@
+<div class="formContainer">
+  <Form class="registerForm" (submit)="setNewUser()" role="form" [formGroup]="registerForm">
+    <h2>Register</h2>
+    <label for="username">
+      Username <br />
+      <input
+        type="text"
+        id="username"
+        name="username"
+        formControlName="username"
+        placeholder="Write your username"
+        required
+      />
+    </label>
+    <label for="userEmail">
+      Email <br />
+      <input
+        type="email"
+        name="userEmail"
+        id="userEmail"
+        formControlName="email"
+        placeholder="Write your email"
+        required
+      />
+    </label>
+    <label for="password">
+      Password <br />
+      <input
+        type="password"
+        name="password"
+        id="password"
+        formControlName="password"
+        placeholder="Write your password"
+        required
+      />
+    </label>
+    <button type="submit" role="button">Create account</button>
+    <h3>Already have an account?</h3>
+    <a routerLink="/login">Log in</a>
+  </Form>
+</div>
